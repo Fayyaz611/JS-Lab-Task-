@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fayyaz - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Fayyaz's Portfolio</h1>
+    <button id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+  </header>
+
+  <p id="greeting"></p>
+
+  <nav>
+    <button onclick="showSection('about')">About</button>
+    <button onclick="showSection('projects')">Projects</button>
+    <button onclick="showSection('contact')">Contact</button>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science student at AIUB. This is a portfolio to showcase all my projects I've done over the course of my undergrad so far
+    </p>
+  </section>
+
+  <section id="projects" style="display:none;">
+    <h2>Projects</h2>
+    <table border="1" cellpadding="8">
+      <tr>
+        <th>Project</th>
+        <th>Type</th>
+      </tr>
+      <tr>
+        <td>EV Sustainability in Bangladesh</td>
+        <td>Statistics Project</td>
+      </tr>
+      <tr>
+        <td>Car Dealership Management System</td>
+        <td>Dotnet Project</td>
+      </tr>
+      <tr>
+        <td>SADDS</td>
+        <td>Software SRS report </td>
+      </tr>
+      <tr>
+        <td>Waterlevel Indicator</td>
+        <td>Hardware Project</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="contact" style="display:none;">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name"><br>
+      <span class="error" id="nameError"></span>
+      <br>
+      <br>
+
+      <label for="email">Email:</label>
+      <br>
+      <input type="text" id="email">
+      <br>
+      <span class="error" id="emailError"></span>
+      <br><br>
+
+      <label for="message">Message:</label>
+      <br>
+      <textarea id="message" rows="4"></textarea>
+      <br>
+      <span class="error" id="messageError"></span>
+      <br>
+      <br>
+
+      <button type="submit">Send</button>
+    </form>
+    <p id="formResult"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
